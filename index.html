@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Samrath Nayak - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+      
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      
+      .hero-bg {
+        background: linear-gradient(
+          135deg,
+          #f8fafc 0%,
+          #e2e8f0 25%,
+          #cbd5e1 50%,
+          #94a3b8 75%,
+          #64748b 100%
+        );
+      }
+      
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(148, 163, 184, 0.2);
+      }
+      
+      .gradient-text {
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      
+      .floating-animation {
+        animation: float 6s ease-in-out infinite;
+      }
+      
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+      }
+      
+      .card-hover {
+        transition: all 0.3s ease;
+      }
+      
+      .card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 25px 50px -12px rgba(148, 163, 184, 0.3);
+      }
+      
+      .skill-tag {
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
+        border: 1px solid rgba(203, 213, 225, 0.6);
+        transition: all 0.3s ease;
+      }
+      
+      .skill-tag:hover {
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+        border-color: rgba(59, 130, 246, 0.3);
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body class="text-slate-700 bg-white">
+    <!-- Header -->
+    <header class="fixed w-full glass-effect z-30 shadow-sm">
+      <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center text-white font-bold shadow-md">
+            SN
+          </div>
+          <div class="font-semibold text-slate-700">Samrath Nayak</div>
+        </div>
+        <nav class="hidden md:flex gap-6 items-center">
+          <a href="#home" class="text-slate-600 hover:text-blue-500 transition-colors font-medium">Home</a>
+          <a href="#about" class="text-slate-600 hover:text-blue-500 transition-colors font-medium">About</a>
+          <a href="#projects" class="text-slate-600 hover:text-blue-500 transition-colors font-medium">Projects</a>
+          <a href="#blog" class="text-slate-600 hover:text-blue-500 transition-colors font-medium">Blog</a>
+          <a href="#contact" class="px-6 py-2 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
+            Hire Me
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero-bg pt-28 pb-20 relative overflow-hidden">
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%2394a3b8" fill-opacity="0.1"%3E%3Ccircle cx="30" cy="30" r="1"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-50"></div>
+      <div class="max-w-6xl mx-auto px-6 flex flex-col lg:flex-row items-center gap-12 relative z-10">
+        <div class="lg:w-1/2 text-slate-700">
+          <div class="inline-flex items-center gap-2 px-4 py-2 glass-effect rounded-full text-sm mb-6">
+            <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+            Available for hire
+          </div>
+          <h1 class="text-6xl font-bold leading-tight">
+            Hi, I'm <span class="gradient-text">Samrath</span><br />
+            <span class="text-4xl font-light text-slate-500">Software Engineer</span>
+          </h1>
+          <p class="mt-6 text-slate-600 text-lg leading-relaxed">
+            .NET Developer with 4+ years of experience crafting scalable web applications using C#, ASP.NET MVC, SQL Server, and cutting-edge technologies.
+          </p>
+          <div class="mt-8 flex gap-4">
+            <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3 bg-slate-700 text-white rounded-full font-semibold shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
+              <i data-lucide="folder-code" class="w-5 h-5"></i> 
+              View My Work
+            </a>
+            <a href="Profile.pdf" download class="inline-flex items-center gap-2 px-6 py-3 glass-effect text-slate-700 rounded-full font-semibold hover:bg-white/60 transition-all duration-300">
+              <i data-lucide="download" class="w-5 h-5"></i> 
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:w-1/2 flex justify-center">
+          <div class="relative floating-animation">
+            <div class="w-80 h-80 rounded-full overflow-hidden shadow-xl ring-4 ring-white/30">
+              <img src="WhatsApp Image 2025-08-31 at 20.11.10_85e7a1e7.jpg" alt="Samrath Nayak" class="object-cover w-full h-full"/>
+            </div>
+            <div class="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-yellow-300 to-orange-300 rounded-full opacity-60 blur-xl"></div>
+            <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-br from-purple-300 to-pink-300 rounded-full opacity-50 blur-xl"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="max-w-6xl mx-auto px-6 py-20">
+      <div class="text-center max-w-4xl mx-auto">
+        <h2 class="text-4xl font-bold text-slate-700 mb-6">About Me</h2>
+        <p class="text-slate-600 text-lg leading-relaxed">
+          I'm a passionate developer who thrives on creating robust, elegant digital experiences. My expertise spans full-stack development with a deep focus on .NET technologies, database optimization, and modern system architecture. I believe in writing clean, maintainable code that stands the test of time.
+        </p>
+        
+        <div class="mt-12 grid md:grid-cols-3 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-md">
+              <i data-lucide="code-2" class="w-8 h-8 text-white"></i>
+            </div>
+            <h3 class="font-semibold text-slate-700 mb-2">Backend Development</h3>
+            <p class="text-slate-500 text-sm">Expert in .NET, C#, and database design</p>
+          </div>
+          <div class="text-center">
+            <div class="w-16 h-16 bg-gradient-to-br from-emerald-400 to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-md">
+              <i data-lucide="layout" class="w-8 h-8 text-white"></i>
+            </div>
+            <h3 class="font-semibold text-slate-700 mb-2">Frontend Design</h3>
+            <p class="text-slate-500 text-sm">Modern UI/UX with React and responsive design</p>
+          </div>
+          <div class="text-center">
+            <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-amber-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-md">
+              <i data-lucide="settings" class="w-8 h-8 text-white"></i>
+            </div>
+            <h3 class="font-semibold text-slate-700 mb-2">DevOps & Cloud</h3>
+            <p class="text-slate-500 text-sm">CI/CD pipelines and cloud infrastructure</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="bg-gradient-to-br from-slate-50 to-blue-50/50 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center text-slate-700 mb-12">Skills & Expertise</h2>
+        <div class="flex flex-wrap gap-4 justify-center">
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="code" class="w-4 h-4 text-blue-500"></i> ASP.NET MVC
+          </span>
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="file-code" class="w-4 h-4 text-purple-500"></i> C#
+          </span>
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="layers" class="w-4 h-4 text-emerald-500"></i> Entity Framework
+          </span>
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="database" class="w-4 h-4 text-orange-500"></i> SQL Server
+          </span>
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="terminal" class="w-4 h-4 text-yellow-500"></i> Python
+          </span>
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="settings" class="w-4 h-4 text-rose-500"></i> DevOps
+          </span>
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="layout" class="w-4 h-4 text-cyan-500"></i> React
+          </span>
+          <span class="skill-tag flex items-center gap-2 px-5 py-3 rounded-full text-sm font-medium text-slate-600 bg-white shadow-sm">
+            <i data-lucide="cloud" class="w-4 h-4 text-indigo-500"></i> APIs
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="max-w-6xl mx-auto px-6 py-20">
+      <h2 class="text-4xl font-bold text-center text-slate-700 mb-4">Featured Projects</h2>
+      <p class="text-center text-slate-500 mb-12 max-w-2xl mx-auto">
+        Here are some of the projects I've worked on that showcase my skills and passion for development.
+      </p>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card-hover group relative overflow-hidden rounded-2xl bg-white shadow-md border border-slate-200">
+          <div class="absolute inset-0 bg-gradient-to-br from-blue-50 to-indigo-50"></div>
+          <div class="relative p-8">
+            <div class="w-14 h-14 bg-gradient-to-br from-blue-400 to-blue-500 rounded-2xl flex items-center justify-center mb-6 shadow-md group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="layers" class="w-7 h-7 text-white"></i>
+            </div>
+            <h3 class="font-bold text-xl text-slate-700 mb-3">Incident Tracker</h3>
+            <p class="text-slate-500 mb-6 leading-relaxed">
+              A comprehensive .NET-based incident tracking system featuring real-time dashboards, automated reporting, and seamless SQL Server integration.
+            </p>
+            <div class="flex gap-4 text-sm">
+              <a href="#" class="text-blue-500 hover:text-blue-600 font-medium hover:underline transition-colors">
+                GitHub →
+              </a>
+              <a href="#" class="text-blue-500 hover:text-blue-600 font-medium hover:underline transition-colors">
+                Live Demo →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-hover group relative overflow-hidden rounded-2xl bg-white shadow-md border border-slate-200">
+          <div class="absolute inset-0 bg-gradient-to-br from-emerald-50 to-teal-50"></div>
+          <div class="relative p-8">
+            <div class="w-14 h-14 bg-gradient-to-br from-emerald-400 to-emerald-500 rounded-2xl flex items-center justify-center mb-6 shadow-md group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="bar-chart" class="w-7 h-7 text-white"></i>
+            </div>
+            <h3 class="font-bold text-xl text-slate-700 mb-3">Analytics Dashboard</h3>
+            <p class="text-slate-500 mb-6 leading-relaxed">
+              Interactive data visualization platform built with ASP.NET MVC and Chart.js for comprehensive business intelligence and reporting.
+            </p>
+            <div class="flex gap-4 text-sm">
+              <a href="#" class="text-emerald-500 hover:text-emerald-600 font-medium hover:underline transition-colors">
+                GitHub →
+              </a>
+              <a href="#" class="text-emerald-500 hover:text-emerald-600 font-medium hover:underline transition-colors">
+                Live Demo →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-hover group relative overflow-hidden rounded-2xl bg-white shadow-md border border-slate-200">
+          <div class="absolute inset-0 bg-gradient-to-br from-violet-50 to-purple-50"></div>
+          <div class="relative p-8">
+            <div class="w-14 h-14 bg-gradient-to-br from-violet-400 to-violet-500 rounded-2xl flex items-center justify-center mb-6 shadow-md group-hover:scale-110 transition-transform duration-300">
+              <i data-lucide="cloud" class="w-7 h-7 text-white"></i>
+            </div>
+            <h3 class="font-bold text-xl text-slate-700 mb-3">DevOps Automation</h3>
+            <p class="text-slate-500 mb-6 leading-relaxed">
+              Complete CI/CD pipeline solution using Azure DevOps for automated testing, building, and deployment of .NET applications.
+            </p>
+            <div class="flex gap-4 text-sm">
+              <a href="#" class="text-violet-500 hover:text-violet-600 font-medium hover:underline transition-colors">
+                GitHub →
+              </a>
+              <a href="#" class="text-violet-500 hover:text-violet-600 font-medium hover:underline transition-colors">
+                Live Demo →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="bg-gradient-to-br from-slate-50 to-blue-50/50 py-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center text-slate-700 mb-4">Latest Articles</h2>
+        <p class="text-center text-slate-500 mb-12 max-w-2xl mx-auto">
+          Insights, tutorials, and thoughts on software development and technology trends.
+        </p>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+          <article class="card-hover group bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200">
+            <div class="h-2 bg-gradient-to-r from-pink-400 to-rose-400"></div>
+            <div class="p-8">
+              <div class="flex items-center gap-2 text-sm text-slate-400 mb-3">
+                <i data-lucide="calendar" class="w-4 h-4"></i>
+                <time>Aug 25, 2025</time>
+              </div>
+              <h3 class="font-bold text-xl text-slate-700 mb-3 group-hover:text-pink-500 transition-colors">
+                Optimizing SQL Queries
+              </h3>
+              <p class="text-slate-500 mb-4 leading-relaxed">
+                Best practices and advanced techniques for writing efficient SQL queries that scale with millions of records.
+              </p>
+              <a href="#" class="inline-flex items-center gap-2 text-pink-500 hover:text-pink-600 font-medium transition-colors">
+                Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card-hover group bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200">
+            <div class="h-2 bg-gradient-to-r from-emerald-400 to-teal-400"></div>
+            <div class="p-8">
+              <div class="flex items-center gap-2 text-sm text-slate-400 mb-3">
+                <i data-lucide="calendar" class="w-4 h-4"></i>
+                <time>Aug 20, 2025</time>
+              </div>
+              <h3 class="font-bold text-xl text-slate-700 mb-3 group-hover:text-emerald-500 transition-colors">
+                .NET 8 New Features
+              </h3>
+              <p class="text-slate-500 mb-4 leading-relaxed">
+                A comprehensive developer's guide to the latest features in .NET 8 and how they enhance application performance.
+              </p>
+              <a href="#" class="inline-flex items-center gap-2 text-emerald-500 hover:text-emerald-600 font-medium transition-colors">
+                Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card-hover group bg-white rounded-2xl shadow-md overflow-hidden border border-slate-200">
+            <div class="h-2 bg-gradient-to-r from-amber-400 to-orange-400"></div>
+            <div class="p-8">
+              <div class="flex items-center gap-2 text-sm text-slate-400 mb-3">
+                <i data-lucide="calendar" class="w-4 h-4"></i>
+                <time>Aug 15, 2025</time>
+              </div>
+              <h3 class="font-bold text-xl text-slate-700 mb-3 group-hover:text-amber-500 transition-colors">
+                DevOps for Beginners
+              </h3>
+              <p class="text-slate-500 mb-4 leading-relaxed">
+                Step-by-step guide to implementing CI/CD pipelines with Azure DevOps, from basic setup to advanced automation.
+              </p>
+              <a href="#" class="inline-flex items-center gap-2 text-amber-500 hover:text-amber-600 font-medium transition-colors">
+                Read More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-slate-100 via-blue-100 to-indigo-100 relative overflow-hidden">
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%2394a3b8" fill-opacity="0.1"%3E%3Ccircle cx="30" cy="30" r="1"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-30"></div>
+      
+      <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+        <h2 class="text-4xl font-bold text-slate-700 mb-6">Let's Work Together</h2>
+        <p class="text-slate-600 text-lg mb-12 max-w-2xl mx-auto">
+          Ready to bring your next project to life? I'm always excited to collaborate on innovative solutions and challenging problems.
+        </p>
+
+        <div class="flex justify-center flex-wrap gap-4 mb-8">
+          <a href="mailto:nayaksamrath2202@gmail.com" class="group glass-effect p-4 rounded-2xl hover:bg-white/60 transition-all duration-300 hover:scale-110 shadow-sm" aria-label="Email">
+            <i data-lucide="mail" class="w-7 h-7 text-slate-600 group-hover:text-blue-500 transition-colors"></i>
+          </a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="group glass-effect p-4 rounded-2xl hover:bg-white/60 transition-all duration-300 hover:scale-110 shadow-sm" aria-label="LinkedIn">
+            <i data-lucide="linkedin" class="w-7 h-7 text-slate-600 group-hover:text-blue-500 transition-colors"></i>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="group glass-effect p-4 rounded-2xl hover:bg-white/60 transition-all duration-300 hover:scale-110 shadow-sm" aria-label="GitHub">
+            <i data-lucide="github" class="w-7 h-7 text-slate-600 group-hover:text-blue-500 transition-colors"></i>
+          </a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" class="group glass-effect p-4 rounded-2xl hover:bg-white/60 transition-all duration-300 hover:scale-110 shadow-sm" aria-label="Twitter">
+            <i data-lucide="twitter" class="w-7 h-7 text-slate-600 group-hover:text-blue-500 transition-colors"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="group glass-effect p-4 rounded-2xl hover:bg-white/60 transition-all duration-300 hover:scale-110 shadow-sm" aria-label="Instagram">
+            <i data-lucide="instagram" class="w-7 h-7 text-slate-600 group-hover:text-blue-500 transition-colors"></i>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" class="group glass-effect p-4 rounded-2xl hover:bg-white/60 transition-all duration-300 hover:scale-110 shadow-sm" aria-label="YouTube">
+            <i data-lucide="youtube" class="w-7 h-7 text-slate-600 group-hover:text-blue-500 transition-colors"></i>
+          </a>
+        </div>
+        
+        <div class="glass-effect rounded-2xl p-8 max-w-md mx-auto shadow-md border border-slate-200">
+          <p class="text-slate-700 mb-4 font-medium">Ready to start a conversation?</p>
+          <a href="mailto:nayaksamrath2202@gmail.com" class="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-full font-semibold shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
+            <i data-lucide="send" class="w-5 h-5"></i>
+            Send me a message
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-8 bg-slate-200 text-center">
+      <div class="max-w-6xl mx-auto px-6">
+        <p class="text-slate-500">
+          © 2025 Samrath Nayak - Crafted with <span class="text-red-400">❤️</span> and passion
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+      
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
